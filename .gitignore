@@ -1,0 +1,22 @@
+# Allowlist: everything is ignored unless it is named here, so traffic
+# captures, backups and other local files cannot be committed by accident.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/package.json
+!/deepfox.cmd
+!/agent/
+!/bin/
+!/native/
+!/src/
+!/test/
+
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.har
+*.request
+*.response
+.env*

@@ -1,0 +1,15 @@
+{
+  "name": "deepfox",
+  "version": "0.1.0",
+  "description": "Firefox wrapper that exposes the real browser, on your real profiles, to agents over MCP - driven from inside the browser process, without stealing focus.",
+  "type": "module",
+  "bin": { "deepfox": "bin/deepfox.mjs" },
+  "engines": { "node": ">=22.16" },
+  "os": ["win32"],
+  "scripts": {
+    "start": "node bin/deepfox.mjs",
+    "test": "node test/run.mjs",
+    "build:guard": "nasm -f bin native/focusguard.asm -o native/focusguard.bin && node native/embed.mjs"
+  },
+  "license": "MPL-2.0"
+}
