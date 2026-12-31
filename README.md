@@ -2,9 +2,9 @@
 
 **An MCP server that gives your AI agent a real Firefox on Windows.** The agent opens pages, clicks, types and reads in the background. You keep your mouse, your keyboard and the window you are working in.
 
-[![An agent paints the Mona Lisa in a web version of MS Paint with 2,800 mouse strokes](docs/media/mona-lisa.webp)](docs/media/mona-lisa.mp4)
+[![An agent paints the Mona Lisa in a web version of MS Paint with 2,800 mouse strokes](docs/media/mona-lisa.webp)](https://cdn.jsdelivr.net/gh/nomeaning-3336/deepfox@main/docs/media/mona-lisa.mp4)
 
-*"Paint the Mona Lisa for me." The agent reads the painting on Wikipedia, plans 2,800 brush strokes and paints them one by one with mouse input in [jspaint](https://jspaint.app), a web version of MS Paint. That took 9 minutes; the video is sped up. Left: the agent ([pi](https://pi.dev)). Right: my own Firefox. [More videos](#more-videos).*
+*"Paint the Mona Lisa for me." The agent reads the painting on Wikipedia, plans 2,800 brush strokes and paints them one by one with mouse input in [jspaint](https://jspaint.app), a web version of MS Paint. That took 9 minutes; the video is sped up. Left: the agent ([pi](https://pi.dev)). Right: my own Firefox. Click it for the full-size video, or see [more videos](#more-videos).*
 
 ## Give this to your agent/harness to install it as an MCP
 
@@ -16,7 +16,7 @@ Do every step yourself. Do not give me steps to do.
 
 1. Check for Git, Firefox and Node.js 22.16 or newer. Install what is missing with
    winget (Git.Git, Mozilla.Firefox, OpenJS.NodeJS.LTS), then use a new shell.
-2. Clone https://github.com/nomeaning-3336/deepfox into my user folder.
+2. Clone https://github.com/nomeaning-3336/deepfox into my user folder with --depth 1.
    If it is already there, run "git pull" in it instead.
 3. Run: node "<full path to deepfox>\bin\deepfox.mjs" doctor
    It must end with "all checks passed". If it does not, fix what it names and run it again.
@@ -85,11 +85,11 @@ Each video is one take of one agent, in the Firefox I use every day. Speed-ups a
 
 **GitHub.** Makes a private repository, adds a GitHub Actions workflow, waits for the green check, reads the log and deletes the repository again.
 
-[![An agent creates a GitHub repository, runs a workflow and deletes the repository](docs/media/github.webp)](docs/media/github.mp4)
+[![An agent creates a GitHub repository, runs a workflow and deletes the repository](docs/media/github.webp)](https://cdn.jsdelivr.net/gh/nomeaning-3336/deepfox@main/docs/media/github.mp4)
 
 **HackerOne.** Fills in a report draft: title, weakness, severity, description and impact. The bug is made up, and the report was never submitted.
 
-[![An agent fills in a HackerOne report draft](docs/media/hackerone.webp)](docs/media/hackerone.mp4)
+[![An agent fills in a HackerOne report draft](docs/media/hackerone.webp)](https://cdn.jsdelivr.net/gh/nomeaning-3336/deepfox@main/docs/media/hackerone.mp4)
 
 ## Which Firefox it uses
 
